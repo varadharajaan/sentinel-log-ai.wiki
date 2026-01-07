@@ -12,6 +12,7 @@
 ### Architecture
 - [[Overview|Architecture-Overview]]
 - [[Design Patterns|Design-Patterns]]
+- [[Storage and Retention|Storage-Retention]]
 
 ### Features
 - [[CLI and UX|CLI-UX]]

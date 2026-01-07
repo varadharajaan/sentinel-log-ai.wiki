@@ -2,27 +2,29 @@
 
 **AI-Powered Log Intelligence**
 
+*Crafted by [Varad](https://github.com/varadharajaan)*
+
 ---
 
 ### Getting Started
 - [[Home]]
 - [[Quick Start|Quick-Start]]
-- [[Demo Walkthrough|Demo-Walkthrough]]
+- [[Demo|demo/README]]
 
 ### Architecture
 - [[Overview|Architecture-Overview]]
 - [[Design Patterns|Design-Patterns]]
-- [[Storage and Retention|Storage-Retention]]
 
 ### Features
 - [[CLI and UX|CLI-UX]]
-- [[Alerting and Integrations|Alerting-Integrations]]
-- [[Benchmarking]]
+- [[Evaluation and Quality|Evaluation-Guide]]
+
+### Deployment
+- [[Packaging Guide|Packaging-Guide]]
 
 ### Reference
 - [[Configuration|Configuration-Reference]]
 - [[Error Codes|Error-Codes]]
-- [[Troubleshooting]]
 - [[FAQ]]
 
 ### Community

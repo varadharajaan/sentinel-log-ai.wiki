@@ -1,4 +1,4 @@
-﻿# Sentinel Log AI
+# Sentinel Log AI
 
 **AI-Powered Log Intelligence**
 
@@ -16,6 +16,7 @@
 
 ### Features
 - [[CLI and UX|CLI-UX]]
+- [[Alerting and Integrations|Alerting-Integrations]]
 - [[Benchmarking]]
 
 ### Reference

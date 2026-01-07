@@ -1,28 +1,29 @@
-# Sentinel Log AI
+﻿# Sentinel Log AI
 
-**🔍 AI-Powered Log Intelligence**
-
-*Crafted with ❤️ by [Varad](https://github.com/varadharajaan)*
+**AI-Powered Log Intelligence**
 
 ---
 
-### 🚀 Getting Started
+### Getting Started
 - [[Home]]
 - [[Quick Start|Quick-Start]]
+- [[Demo Walkthrough|Demo-Walkthrough]]
 
-### 🏗️ Architecture
+### Architecture
 - [[Overview|Architecture-Overview]]
 - [[Design Patterns|Design-Patterns]]
 
-### ✨ Features
-- [[CLI & UX|CLI-UX]]
+### Features
+- [[CLI and UX|CLI-UX]]
+- [[Benchmarking]]
 
-### 📖 Reference
+### Reference
 - [[Configuration|Configuration-Reference]]
 - [[Error Codes|Error-Codes]]
+- [[Troubleshooting]]
 - [[FAQ]]
 
-### 👥 Community
+### Community
 - [[Contributing]]
 - [[Testing Guide|Testing-Guide]]
 
